@@ -35,4 +35,4 @@ The Mission 3 repository is https://github.com/paigemcmanus-byte/pricingstrategy
 
 ## Deployment status
 
-Repository destination: https://github.com/paigemcmanus-byte/pricingstrategy.git. Deployment remains pending until the source is pushed, the GitHub Pages workflow runs, and the published URL and downloads are verified.
+Repository destination: https://github.com/paigemcmanus-byte/pricingstrategy.git. GitHub Pages is configured in workflow mode. The first workflow run began before Pages was enabled and failed at its configuration step; this follow-up push triggers a fresh deployment. Verify the live site and both student downloads after the workflow succeeds.
